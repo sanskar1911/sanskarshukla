@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sanskar's Blog</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;600;700&family=Space+Mono:ital@0;1&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-logo">SANSKAR<span>'S</span> BLOG</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="travel.html">Travel</a></li>
+      <li><a href="finance.html">Finance</a></li>
+      <li><a href="others.html">Others</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-bg-text">BLOG</div>
+    <div class="hero-content">
+      <p class="hero-tag">✦ Welcome to the World of Words ✦</p>
+      <h1 class="hero-title">SANSKAR'S<br/><span>BLOG</span></h1>
+      <p class="hero-sub">Travel · Finance · Life & More</p>
+      <a href="#posts" class="hero-btn">Explore Posts</a>
+    </div>
+    <div class="hero-scroll">SCROLL ↓</div>
+  </header>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+    <a href="travel.html" class="cat-card travel">
+      <div class="cat-icon">✈</div>
+      <h3>Travel</h3>
+      <p>Destinations, tips & adventures</p>
+      <span class="cat-arrow">→</span>
+    </a>
+    <a href="finance.html" class="cat-card finance">
+      <div class="cat-icon">₹</div>
+      <h3>Finance</h3>
+      <p>Money, investing & freedom</p>
+      <span class="cat-arrow">→</span>
+    </a>
+    <a href="others.html" class="cat-card others">
+      <div class="cat-icon">✦</div>
+      <h3>Others</h3>
+      <p>Life, thoughts & everything else</p>
+      <span class="cat-arrow">→</span>
+    </a>
+  </section>
+
+  <!-- LATEST POSTS -->
+  <section class="posts-section" id="posts">
+    <div class="section-header">
+      <span class="section-tag">Latest</span>
+      <h2>RECENT POSTS</h2>
+    </div>
+
+    <div class="posts-grid">
+
+      <article class="post-card featured">
+        <div class="post-cat-label travel-label">✈ Travel</div>
+        <h2 class="post-title">Top 5 Hidden Gems in India You Must Visit</h2>
+        <p class="post-excerpt">India is vast and beautiful. Beyond the tourist trail lie places that will leave you breathless — from hidden valleys to ancient temples...</p>
+        <div class="post-meta">
+          <span>Sanskar</span>
+          <span>•</span>
+          <span>April 2025</span>
+        </div>
+        <a href="travel.html" class="read-more">Read More →</a>
+      </article>
+
+      <article class="post-card">
+        <div class="post-cat-label finance-label">₹ Finance</div>
+        <h2 class="post-title">How to Start Investing with Just ₹500/Month</h2>
+        <p class="post-excerpt">You don't need lakhs to start investing. Here's a beginner's guide to building wealth with small, consistent investments...</p>
+        <div class="post-meta">
+          <span>Sanskar</span>
+          <span>•</span>
+          <span>March 2025</span>
+        </div>
+        <a href="finance.html" class="read-more">Read More →</a>
+      </article>
+
+      <article class="post-card">
+        <div class="post-cat-label others-label">✦ Others</div>
+        <h2 class="post-title">10 Habits That Changed My Life in 2024</h2>
+        <p class="post-excerpt">Small daily habits compound into massive life changes. Here are the 10 habits that transformed my daily routine and mindset...</p>
+        <div class="post-meta">
+          <span>Sanskar</span>
+          <span>•</span>
+          <span>February 2025</span>
+        </div>
+        <a href="others.html" class="read-more">Read More →</a>
+      </article>
+
+      <article class="post-card">
+        <div class="post-cat-label travel-label">✈ Travel</div>
+        <h2 class="post-title">Goa on a Budget: Complete Travel Guide</h2>
+        <p class="post-excerpt">Goa doesn't have to be expensive. Here's how I spent 5 days in Goa for under ₹8,000 including stay, food and transport...</p>
+        <div class="post-meta">
+          <span>Sanskar</span>
+          <span>•</span>
+          <span>January 2025</span>
+        </div>
+        <a href="travel.html" class="read-more">Read More →</a>
+      </article>
+
+      <article class="post-card">
+        <div class="post-cat-label finance-label">₹ Finance</div>
+        <h2 class="post-title">SIP vs Lump Sum: Which is Better for You?</h2>
+        <p class="post-excerpt">The age-old debate in Indian investing. I break down both strategies with real numbers so you can decide what works for your goals...</p>
+        <div class="post-meta">
+          <span>Sanskar</span>
+          <span>•</span>
+          <span>January 2025</span>
+        </div>
+        <a href="finance.html" class="read-more">Read More →</a>
+      </article>
+
+      <article class="post-card">
+        <div class="post-cat-label others-label">✦ Others</div>
+        <h2 class="post-title">Why Reading 20 Pages a Day Will Change You</h2>
+        <p class="post-excerpt">Books are the cheapest self-improvement tool. I read 20 pages a day for a year — here's what happened to my thinking and life...</p>
+        <div class="post-meta">
+          <span>Sanskar</span>
+          <span>•</span>
+          <span>December 2024</span>
+        </div>
+        <a href="others.html" class="read-more">Read More →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="newsletter-inner">
+      <h2>JOIN THE COMMUNITY</h2>
+      <p>Get the latest posts on travel, finance & life delivered to your inbox.</p>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Enter your email address..."/>
+        <button>Subscribe →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">SANSKAR<span>'S</span> BLOG</div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="travel.html">Travel</a>
+      <a href="finance.html">Finance</a>
+      <a href="others.html">Others</a>
+      <a href="about.html">About</a>
+    </div>
+    <p class="footer-copy">© 2025 Sanskar's Blog. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
